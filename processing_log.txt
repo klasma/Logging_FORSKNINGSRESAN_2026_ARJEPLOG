@@ -1,29 +1,29 @@
-2026-12-04 05:49:08 Started replace_files.
-2026-12-04 05:49:08 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-04 05:49:09 Downloading observations.
-2026-12-04 05:49:09 Updating 6822 taxa from 2026-12-03 (=2026-12-04 - 1 days) to 2026-12-04.
-2026-12-04 05:49:09 2026-12-04
-2026-12-04 05:49:14   upserted 43 observations
-2026-12-04 05:49:21 2026-12-03
-2026-12-04 05:49:32   upserted 6260 observations
-2026-12-04 05:49:38 Processing.
-2026-12-04 05:49:38 Loading species.
-2026-12-04 05:49:43 Loading notifications from shape files.
-2026-12-04 05:49:44 Loading observations.
-2026-12-04 05:49:56 Adding observations to notifications.
-2026-12-04 05:50:01 Freeing memory.
-2026-12-04 05:50:01 Loading observation Excel dictionaries.
-2026-12-04 05:50:03 Adding owners.
-2026-12-04 05:50:21 Processing logging notifications.
-2026-12-04 05:50:21 Generating observation maps.
-2026-12-04 05:53:11 Generating knärot maps.
-2026-12-04 05:53:27 Generating complaints.
-2026-12-04 05:53:43 Generating complaint letters.
-2026-12-04 05:53:58 Generating requests.
-2026-12-04 05:54:13 Generating request letters.
-2026-12-04 05:54:42 Saving notification information to Excel.
-2026-12-04 05:54:42 Saving list of notifications to json.
-2026-12-04 05:54:42 Copying species text document.
-2026-12-04 05:54:42 Saving observations to Excel.
-2026-12-04 05:54:58 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-04 05:54:58 Pushing 1 repos.
+2026-12-05 05:46:08 Started replace_files.
+2026-12-05 05:46:08 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-05 05:46:09 Downloading observations.
+2026-12-05 05:46:09 Updating 6822 taxa from 2026-12-04 (=2026-12-05 - 1 days) to 2026-12-05.
+2026-12-05 05:46:09 2026-12-05
+2026-12-05 05:46:16   upserted 44 observations
+2026-12-05 05:46:22 2026-12-04
+2026-12-05 05:46:29   upserted 2487 observations
+2026-12-05 05:46:36 Processing.
+2026-12-05 05:46:36 Loading species.
+2026-12-05 05:46:41 Loading notifications from shape files.
+2026-12-05 05:46:42 Loading observations.
+2026-12-05 05:46:53 Adding observations to notifications.
+2026-12-05 05:46:58 Freeing memory.
+2026-12-05 05:46:58 Loading observation Excel dictionaries.
+2026-12-05 05:47:00 Adding owners.
+2026-12-05 05:47:18 Processing logging notifications.
+2026-12-05 05:47:18 Generating observation maps.
+2026-12-05 05:50:05 Generating knärot maps.
+2026-12-05 05:50:20 Generating complaints.
+2026-12-05 05:50:37 Generating complaint letters.
+2026-12-05 05:50:52 Generating requests.
+2026-12-05 05:51:07 Generating request letters.
+2026-12-05 05:51:37 Saving notification information to Excel.
+2026-12-05 05:51:37 Saving list of notifications to json.
+2026-12-05 05:51:37 Copying species text document.
+2026-12-05 05:51:37 Saving observations to Excel.
+2026-12-05 05:51:53 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-05 05:51:53 Pushing 1 repos.
