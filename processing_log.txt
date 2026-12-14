@@ -1,30 +1,36 @@
-2026-12-13 05:54:07 Started replace_files.
-2026-12-13 05:54:07 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-13 05:54:08 Downloading observations.
-2026-12-13 05:54:08 Updating 6822 taxa from 2026-12-12 (=2026-12-13 - 1 days) to 2026-12-13.
-2026-12-13 05:54:08 2026-12-13
-2026-12-13 05:54:10   upserted 67 observations
-2026-12-13 05:54:16 2026-12-12
-2026-12-13 05:54:20   upserted 2817 observations
-2026-12-13 05:54:26   removed 2 observations deleted from Artportalen
-2026-12-13 05:54:26 Processing.
-2026-12-13 05:54:26 Loading species.
-2026-12-13 05:54:31 Loading notifications from shape files.
-2026-12-13 05:54:32 Loading observations.
-2026-12-13 05:54:44 Adding observations to notifications.
-2026-12-13 05:54:49 Freeing memory.
-2026-12-13 05:54:49 Loading observation Excel dictionaries.
-2026-12-13 05:54:51 Adding owners.
-2026-12-13 05:55:09 Processing logging notifications.
-2026-12-13 05:55:09 Generating observation maps.
-2026-12-13 05:57:57 Generating knärot maps.
-2026-12-13 05:58:12 Generating complaints.
-2026-12-13 05:58:28 Generating complaint letters.
-2026-12-13 05:58:43 Generating requests.
-2026-12-13 05:58:58 Generating request letters.
-2026-12-13 05:59:27 Saving notification information to Excel.
-2026-12-13 05:59:27 Saving list of notifications to json.
-2026-12-13 05:59:27 Copying species text document.
-2026-12-13 05:59:27 Saving observations to Excel.
-2026-12-13 05:59:43 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-13 05:59:43 Pushing 1 repos.
+2026-12-14 22:56:07 Started job.
+2026-12-14 22:56:07 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-14 22:56:09 Loaded 33 notifications.
+2026-12-14 22:56:09 Loading species.
+2026-12-14 22:56:14 Downloading observations.
+2026-12-14 22:56:15 Updating 6822 taxa from 2026-12-13 (=2026-12-14 - 1 days) to 2026-12-14.
+2026-12-14 22:56:15 2026-12-14
+2026-12-14 22:56:26   upserted 4977 observations
+2026-12-14 22:56:32   removed 1 observations deleted from Artportalen
+2026-12-14 22:56:32 2026-12-13
+2026-12-14 22:56:41   upserted 2838 observations
+2026-12-14 22:56:47 Loading observations.
+2026-12-14 22:56:58 Adding observations to notifications.
+2026-12-14 22:57:00 Loading observation Excel dictionaries.
+2026-12-14 22:57:02 Adding owners.
+2026-12-14 22:57:20 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
+2026-12-14 22:57:20 Making files for 32 notifications.
+2026-12-14 23:00:04 Running task 2 of 11 (PlotBufferZonesSettings).
+2026-12-14 23:00:04 Making files for 5 notifications.
+2026-12-14 23:00:18 Running task 3 of 11 (FscComplaintSettings).
+2026-12-14 23:00:18 Making files for 32 notifications.
+2026-12-14 23:00:31 Running task 4 of 11 (FscComplaintLetterSettings).
+2026-12-14 23:00:31 Making files for 32 notifications.
+2026-12-14 23:00:45 Running task 5 of 11 (OversightSettings).
+2026-12-14 23:00:45 Making files for 32 notifications.
+2026-12-14 23:00:58 Running task 6 of 11 (OversightLetterSettings).
+2026-12-14 23:00:58 Making files for 32 notifications.
+2026-12-14 23:01:11 Running task 7 of 11 (PrioritizedBirdsSettings).
+2026-12-14 23:01:11 Making files for 25 notifications.
+2026-12-14 23:01:23 Running task 8 of 11 (SpeciesListSettings).
+2026-12-14 23:01:23 Making files for 32 notifications.
+2026-12-14 23:01:37 Running task 9 of 11 (OverviewSettings).
+2026-12-14 23:01:37 Running task 10 of 11 (NotificationListSettings).
+2026-12-14 23:01:37 Running task 11 of 11 (SpeciesTextsSettings).
+2026-12-14 23:01:37 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-14 23:01:37 Pushing 1 repos.
