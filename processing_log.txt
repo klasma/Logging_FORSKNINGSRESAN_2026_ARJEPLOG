@@ -1,36 +1,35 @@
-2026-12-20 05:11:06 Started job.
-2026-12-20 05:11:06 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-20 05:11:08 Loaded 33 notifications.
-2026-12-20 05:11:08 Loading species.
-2026-12-20 05:11:13 Downloading observations.
-2026-12-20 05:11:14 Updating 6822 taxa from 2026-12-19 (=2026-12-20 - 1 days) to 2026-12-20.
-2026-12-20 05:11:14 2026-12-20
-2026-12-20 05:11:20   upserted 32 observations
-2026-12-20 05:11:26 2026-12-19
-2026-12-20 05:11:35   upserted 3423 observations
-2026-12-20 05:11:41   removed 4 observations deleted from Artportalen
-2026-12-20 05:11:41 Loading observations.
-2026-12-20 05:11:52 Adding observations to notifications.
-2026-12-20 05:11:54 Loading observation Excel dictionaries.
-2026-12-20 05:11:56 Adding owners.
-2026-12-20 05:12:14 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
-2026-12-20 05:12:14 Making files for 32 notifications.
-2026-12-20 05:15:00 Running task 2 of 11 (PlotBufferZonesSettings).
-2026-12-20 05:15:00 Making files for 5 notifications.
-2026-12-20 05:15:14 Running task 3 of 11 (FscComplaintSettings).
-2026-12-20 05:15:14 Making files for 32 notifications.
-2026-12-20 05:15:27 Running task 4 of 11 (FscComplaintLetterSettings).
-2026-12-20 05:15:27 Making files for 32 notifications.
-2026-12-20 05:15:41 Running task 5 of 11 (OversightSettings).
-2026-12-20 05:15:41 Making files for 32 notifications.
-2026-12-20 05:15:55 Running task 6 of 11 (OversightLetterSettings).
-2026-12-20 05:15:55 Making files for 32 notifications.
-2026-12-20 05:16:08 Running task 7 of 11 (PrioritizedBirdsSettings).
-2026-12-20 05:16:08 Making files for 25 notifications.
-2026-12-20 05:16:20 Running task 8 of 11 (SpeciesListSettings).
-2026-12-20 05:16:20 Making files for 32 notifications.
-2026-12-20 05:16:34 Running task 9 of 11 (OverviewSettings).
-2026-12-20 05:16:34 Running task 10 of 11 (NotificationListSettings).
-2026-12-20 05:16:34 Running task 11 of 11 (SpeciesTextsSettings).
-2026-12-20 05:16:34 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-20 05:16:34 Pushing 1 repos.
+2026-12-21 05:13:07 Started job.
+2026-12-21 05:13:07 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-21 05:13:09 Loaded 33 notifications.
+2026-12-21 05:13:09 Loading species.
+2026-12-21 05:13:14 Downloading observations.
+2026-12-21 05:13:15 Updating 6822 taxa from 2026-12-20 (=2026-12-21 - 1 days) to 2026-12-21.
+2026-12-21 05:13:15 2026-12-21
+2026-12-21 05:13:20   upserted 679 observations
+2026-12-21 05:13:27 2026-12-20
+2026-12-21 05:13:31   upserted 2619 observations
+2026-12-21 05:13:37 Loading observations.
+2026-12-21 05:13:49 Adding observations to notifications.
+2026-12-21 05:13:50 Loading observation Excel dictionaries.
+2026-12-21 05:13:52 Adding owners.
+2026-12-21 05:14:10 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
+2026-12-21 05:14:10 Making files for 32 notifications.
+2026-12-21 05:16:55 Running task 2 of 11 (PlotBufferZonesSettings).
+2026-12-21 05:16:55 Making files for 5 notifications.
+2026-12-21 05:17:08 Running task 3 of 11 (FscComplaintSettings).
+2026-12-21 05:17:08 Making files for 32 notifications.
+2026-12-21 05:17:22 Running task 4 of 11 (FscComplaintLetterSettings).
+2026-12-21 05:17:22 Making files for 32 notifications.
+2026-12-21 05:17:35 Running task 5 of 11 (OversightSettings).
+2026-12-21 05:17:35 Making files for 32 notifications.
+2026-12-21 05:17:48 Running task 6 of 11 (OversightLetterSettings).
+2026-12-21 05:17:48 Making files for 32 notifications.
+2026-12-21 05:18:01 Running task 7 of 11 (PrioritizedBirdsSettings).
+2026-12-21 05:18:01 Making files for 25 notifications.
+2026-12-21 05:18:14 Running task 8 of 11 (SpeciesListSettings).
+2026-12-21 05:18:14 Making files for 32 notifications.
+2026-12-21 05:18:27 Running task 9 of 11 (OverviewSettings).
+2026-12-21 05:18:28 Running task 10 of 11 (NotificationListSettings).
+2026-12-21 05:18:28 Running task 11 of 11 (SpeciesTextsSettings).
+2026-12-21 05:18:28 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2026-12-21 05:18:28 Pushing 1 repos.
