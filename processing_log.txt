@@ -1,35 +1,35 @@
-2026-12-31 05:25:07 Started job.
-2026-12-31 05:25:07 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-31 05:25:24 Loaded 33 notifications.
-2026-12-31 05:25:24 Loading species.
-2026-12-31 05:25:30 Downloading observations.
-2026-12-31 05:25:31 Updating 6822 taxa from 2026-12-30 (=2026-12-31 - 1 days) to 2026-12-31.
-2026-12-31 05:25:31 2026-12-31
-2026-12-31 05:25:41   upserted 78 observations
-2026-12-31 05:26:46 2026-12-30
-2026-12-31 05:27:48   upserted 5217 observations
-2026-12-31 05:27:56 Loading observations.
-2026-12-31 05:28:10 Adding observations to notifications.
-2026-12-31 05:28:12 Loading observation Excel dictionaries.
-2026-12-31 05:29:06 Adding owners.
-2026-12-31 05:29:25 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
-2026-12-31 05:29:25 Making files for 32 notifications.
-2026-12-31 05:32:18 Running task 2 of 11 (PlotBufferZonesSettings).
-2026-12-31 05:32:18 Making files for 5 notifications.
-2026-12-31 05:32:32 Running task 3 of 11 (FscComplaintSettings).
-2026-12-31 05:32:32 Making files for 32 notifications.
-2026-12-31 05:32:46 Running task 4 of 11 (FscComplaintLetterSettings).
-2026-12-31 05:32:46 Making files for 32 notifications.
-2026-12-31 05:33:01 Running task 5 of 11 (OversightSettings).
-2026-12-31 05:33:01 Making files for 32 notifications.
-2026-12-31 05:33:15 Running task 6 of 11 (OversightLetterSettings).
-2026-12-31 05:33:15 Making files for 32 notifications.
-2026-12-31 05:33:28 Running task 7 of 11 (PrioritizedBirdsSettings).
-2026-12-31 05:33:28 Making files for 25 notifications.
-2026-12-31 05:33:41 Running task 8 of 11 (SpeciesListSettings).
-2026-12-31 05:33:41 Making files for 32 notifications.
-2026-12-31 05:33:55 Running task 9 of 11 (OverviewSettings).
-2026-12-31 05:33:55 Running task 10 of 11 (NotificationListSettings).
-2026-12-31 05:33:55 Running task 11 of 11 (SpeciesTextsSettings).
-2026-12-31 05:33:55 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
-2026-12-31 05:33:55 Pushing 1 repos.
+2027-01-01 07:42:07 Started job.
+2027-01-01 07:42:07 Clearing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2027-01-01 07:42:09 Loaded 33 notifications.
+2027-01-01 07:42:09 Loading species.
+2027-01-01 07:42:15 Downloading observations.
+2027-01-01 07:42:16 Updating 6822 taxa from 2026-12-31 (=2027-01-01 - 1 days) to 2027-01-01.
+2027-01-01 07:42:16 2027-01-01
+2027-01-01 07:42:22   upserted 65 observations
+2027-01-01 07:42:28 2026-12-31
+2027-01-01 07:42:37   upserted 3160 observations
+2027-01-01 07:42:43 Loading observations.
+2027-01-01 07:42:54 Adding observations to notifications.
+2027-01-01 07:42:56 Loading observation Excel dictionaries.
+2027-01-01 07:42:58 Adding owners.
+2027-01-01 07:43:16 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
+2027-01-01 07:43:16 Making files for 32 notifications.
+2027-01-01 07:46:01 Running task 2 of 11 (PlotBufferZonesSettings).
+2027-01-01 07:46:01 Making files for 5 notifications.
+2027-01-01 07:46:15 Running task 3 of 11 (FscComplaintSettings).
+2027-01-01 07:46:15 Making files for 32 notifications.
+2027-01-01 07:46:28 Running task 4 of 11 (FscComplaintLetterSettings).
+2027-01-01 07:46:28 Making files for 32 notifications.
+2027-01-01 07:46:42 Running task 5 of 11 (OversightSettings).
+2027-01-01 07:46:42 Making files for 32 notifications.
+2027-01-01 07:46:55 Running task 6 of 11 (OversightLetterSettings).
+2027-01-01 07:46:55 Making files for 32 notifications.
+2027-01-01 07:47:08 Running task 7 of 11 (PrioritizedBirdsSettings).
+2027-01-01 07:47:08 Making files for 25 notifications.
+2027-01-01 07:47:21 Running task 8 of 11 (SpeciesListSettings).
+2027-01-01 07:47:21 Making files for 32 notifications.
+2027-01-01 07:47:34 Running task 9 of 11 (OverviewSettings).
+2027-01-01 07:47:35 Running task 10 of 11 (NotificationListSettings).
+2027-01-01 07:47:35 Running task 11 of 11 (SpeciesTextsSettings).
+2027-01-01 07:47:35 Pushing repo C:\git\Logging_FORSKNINGSRESAN_2026_ARJEPLOG.
+2027-01-01 07:47:35 Pushing 1 repos.
